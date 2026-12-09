@@ -1,0 +1,13 @@
+# 归一化换行，避免 Windows / macOS 协作时整文件 diff
+* text=auto
+
+# 二进制资源：不做行尾转换与文本 diff
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.psd binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.ttf binary
+*.otf binary
