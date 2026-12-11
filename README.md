@@ -9,7 +9,6 @@ Unity 2D 双世界翻转解谜 · Unity 2022.3 LTS / C# / Built-in 渲染管线 
 
 > **▶ 演示视频**：[B 站在线观看 · 3 分 10 秒](https://www.bilibili.com/video/BV14QCxz1EVc/)
 > 招聘与技术评审通常不会在本机装 Unity 跑工程，视频是第一落点。B 站可直接播放，无需下载。
-> 需要原始画质文件：[完整录屏下载（1.0 GB，Release 附件）](https://github.com/yanglin2028/Kitty-and-the-Zoo/releases/download/v2.0.0/KittyAndTheZoo-DemoVideo.mp4)
 
 ---
 
