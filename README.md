@@ -7,8 +7,9 @@ Unity 2D 双世界翻转解谜 · Unity 2022.3 LTS / C# / Built-in 渲染管线 
 
 ![袋鼠区·异世界视角](Screenshots/09-袋鼠区.png)
 
-> **▶ 演示视频**：（待补，建议 30–60 秒通关录屏，B 站 / YouTube 链接贴在这里）
+> **▶ 演示视频**：[完整演示 · 3 分 09 秒 · 点击播放 / 下载（1.0 GB）](https://github.com/yanglin2028/Kitty-and-the-Zoo/releases/download/v2.0.0/KittyAndTheZoo-DemoVideo.mp4)
 > 招聘与技术评审通常不会在本机装 Unity 跑工程，视频是第一落点。
+> 文件较大（1.0 GB 高码率录屏），建议下载后观看；只想快速了解画面的，可直接看下方截图。
 
 ---
 
